@@ -1,0 +1,13 @@
+{
+  "site": {
+    "logo": "images/logo.jpg",
+    "backgroundImage": "images/wood.jpg"
+  },
+  "videos": [
+    {
+      "title": "Test video",
+      "src": "videos/test.mp4",
+      "poster": "images/test.jpg"
+    }
+  ]
+}
